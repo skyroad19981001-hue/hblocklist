@@ -1,0 +1,60 @@
+# AGH 自定义拦截 - 遥测 / 上报域名
+# 来源: 用户 OpenClash REJECT 规则转 AGH 格式, 2026-12-02, 共 41 个
+# 用法: AGH -> 过滤器 -> 自定义过滤规则, 粘贴下面全部内容, 保存
+# 注意: 原规则里 192.168.100.113 专用的几条, AGH 普通黑名单做不到按 IP 区分, 这里按全局拦截处理
+# 注意: 拦了 hicloud / vmall / update.hicloud 后, 华为云 / 商城 / 系统更新全断, 是原 REJECT 的意思
+
+# --- 华为云 / 账号 / 商城 ---
+||hicloud.com^
+||hicloud.com.cn^
+||vmall.com^
+||dbankcdn.com^
+||data.hicloud.com^
+||dnkeeper.hicloud.com^
+||query.hicloud.com^
+||db.hicloud.com^
+||db.hicloud.com.cn^
+
+# --- 华为系统更新 / 灰度推送 / CDN ---
+||update.hicloud.com^
+||update.hicloud.com.cn^
+||autoupdate.hicloud.com^
+||grad.hicloud.com^
+||sws.hicloud.com^
+||hwcdn.net^
+
+# --- 高德地图 ---
+||amap.com^
+||autonavi.com^
+
+# --- 字节跳动 / TikTok / 今日头条 上报 ---
+||zijieapi.com^
+||isnssdk.com^
+||sgsnssdk.com^
+||toutiaocloud.com^
+||toutiaocloud.net^
+||byteoversea.com^
+||ib.snssdk.com^
+||ichannel.snssdk.com^
+||mon.snssdk.com^
+||mon.tiktokv.com^
+||mon-va.tiktokv.com^
+||mon-sg.tiktokv.com^
+||mon.toutiao.com^
+||aweme.snssdk.com^
+||api-va.tiktokv.com^
+||apmplus.volces.com^
+||coverage-data-center.bytedance.net^
+
+# --- 微信上报 ---
+||ad.wx.com^
+
+# --- 拼多多上报 ---
+||meta.pinduoduo.com^
+||meta.yangkeduo.com^
+
+# --- 其他第三方上报 / 统计 ---
+||api.mixpanel.com^
+||cgi.qplus.com^
+||log.geetest.com^
+||upl.baidu.com^
