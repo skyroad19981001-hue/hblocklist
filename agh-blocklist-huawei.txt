@@ -4,7 +4,7 @@
 # 注意: 原规则里 192.168.100.113 专用的几条, AGH 普通黑名单做不到按 IP 区分, 这里按全局拦截处理
 # 注意: 拦了 hicloud / vmall / update.hicloud 后, 华为云 / 商城 / 系统更新全断, 是原 REJECT 的意思
 # 例外放行：华为联网检测 connectivitycheck，不是上报；拦了会导致手机拿不到 204、一直重试、误判无网
-@@||connectivitycheck.platform.hicloud.com^
+#@@||connectivitycheck.platform.hicloud.com^
 # --- 华为云 / 账号 / 商城 ---
 ||hicloud.com^
 ||hicloud.com.cn^
