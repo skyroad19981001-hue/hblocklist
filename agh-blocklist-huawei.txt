@@ -15,7 +15,10 @@
 ||query.hicloud.com^
 ||db.hicloud.com^
 ||db.hicloud.com.cn^
-
+||huawei.com^
+||dbankcloud.com^
+||dbankcloud.cn^
+||dbankcloud.asia^
 # --- 华为系统更新 / 灰度推送 / CDN ---
 ||update.hicloud.com^
 ||update.hicloud.com.cn^
