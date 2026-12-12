@@ -56,6 +56,7 @@
 # --- 拼多多上报 ---
 ||meta.pinduoduo.com^
 ||meta.yangkeduo.com^
+# --- 易有云/iStoreOS 外链 ---
 ||linkease.com^
 ||ddnsto.com^
 ||koolcenter.com^
