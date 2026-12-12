@@ -49,10 +49,8 @@
 ||api-va.tiktokv.com^
 ||apmplus.volces.com^
 ||coverage-data-center.bytedance.net^
-
 # --- 微信上报 ---
 ||ad.wx.com^
-
 # --- 拼多多上报 ---
 ||meta.pinduoduo.com^
 ||meta.yangkeduo.com^
@@ -60,6 +58,7 @@
 ||linkease.com^
 ||ddnsto.com^
 ||koolcenter.com^
+||istoreos.com^
 # --- 其他第三方上报 / 统计 ---
 ||api.mixpanel.com^
 ||cgi.qplus.com^
