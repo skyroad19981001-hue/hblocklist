@@ -64,3 +64,5 @@
 ||cgi.qplus.com^
 ||log.geetest.com^
 ||upl.baidu.com^
+# --- 猫点饭 MaoFan ---
+||mao.fan^
