@@ -32,11 +32,9 @@
 ||grad.hicloud.com^
 ||sws.hicloud.com^
 ||hwcdn.net^
-
 # --- 高德地图 ---
 ||amap.com^
 ||autonavi.com^
-
 # --- 字节跳动 / TikTok / 今日头条 上报 ---
 ||zijieapi.com^
 ||isnssdk.com^
@@ -70,5 +68,3 @@
 ||cgi.qplus.com^
 ||log.geetest.com^
 ||upl.baidu.com^
-# --- 猫点饭 MaoFan ---
-||mao.fan^
