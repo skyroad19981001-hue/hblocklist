@@ -6,6 +6,12 @@
 # 例外放行：华为联网检测 connectivitycheck，不是上报；拦了会导致手机拿不到 204、一直重试、误判无网
 #@@||connectivitycheck.platform.hicloud.com^
 # --- 华为云 / 账号 / 商城 ---
+||dbankcloud.eu^
+||hicloud.com.lan^
+||dbankcloud.cn.lan^
+||dbankcloud.com.lan^
+||dbankcloud.asia.lan^
+||dbankcloud.eu.lan^
 ||hicloud.com^
 ||hicloud.com.cn^
 ||vmall.com^
